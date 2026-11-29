@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-11-28 20:12:44 UTC
+**Run timestamp:** 2026-11-29 07:36:37 UTC
 
 ## Subscription publisher
 
@@ -12,19 +12,19 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 6240 |
-| Parsed successfully | 4468 |
-| After cleaning/dedupe | 3540 |
-| TCP-reachable | 1189 |
+| Raw configs fetched | 6169 |
+| Parsed successfully | 4495 |
+| After cleaning/dedupe | 3542 |
+| TCP-reachable | 1190 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 338 | 2 | 0 |
-| R3ZARAHIMI | 1281 | 2 | 0 |
-| mahdibland | 4621 | 4 | 0 |
+| PSG | 342 | 2 | 0 |
+| R3ZARAHIMI | 1307 | 2 | 0 |
+| mahdibland | 4520 | 4 | 0 |
 
 ## Protocols in final selection
 
@@ -39,25 +39,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-218 | vless | ipfast.kingmna.com | 443 | 1.5 |
-| 2 | 🏳️ 💥Config_jo-261 | vless | ipfast.kingmna.com | 443 | 1.5 |
-| 3 | 🇺🇸 US | VLESS | @Proxymelimon #1 [fast] | vless | ipfast.kingmna.com | 443 | 1.5 |
-| 4 | 🏁RELAY-162.159.91.211-0953 | trojan | 162.159.91.211 | 443 | 1.6 |
-| 5 | 🏳️ 💥Config_jo-238 | vless | ipfast.kingmna.com | 443 | 1.6 |
-| 6 | 🇽🇽 XX | VLESS | @lockey_vpn #6 [fast] | vless | www.speedtest.net | 8880 | 1.6 |
-| 7 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 1.6 |
-| 8 | 🇽🇽 XX | VLESS | @f_nirevil #1 [fast] | vless | creativecommons.org | 2086 | 1.6 |
-| 9 | 🇺🇸 US | VLESS | @Proxymelimon #2 [fast] | vless | ipfast.kingmna.com | 443 | 1.6 |
-| 10 | 🇽🇽 XX | VLESS | @iran_access #5 [fast] | vless | 104.18.1.125 | 2086 | 1.6 |
-| 11 | 🇺🇸 US | VLESS | @minovpnch #2 [fast] | vless | 151.101.66.219 | 443 | 1.6 |
-| 12 | 🏁RELAY-172.67.74.2-0957 | trojan | 172.67.74.2 | 443 | 1.7 |
-| 13 | 🏁RELAY-104.18.9.83-0982 | trojan | www.calmlunch.com | 443 | 1.7 |
-| 14 | 🏳️ 💥Config_jo-195 | vless | 172.64.155.209 | 443 | 1.7 |
-| 15 | 🇺🇸 US | VLESS | @outline_ir #2 [fast] | vless | 199.232.249.131 | 443 | 1.7 |
-| 16 | 🇽🇽 XX | VLESS | @kesslervpn #4 [fast] | vless | 172.64.149.54 | 443 | 1.7 |
-| 17 | 🇽🇽 XX | VLESS | @iranproxypro #2 [fast] | vless | www.speedtest.net | 443 | 1.7 |
-| 18 | 🇽🇽 XX | VLESS | @new_proxy_channel #2 [fast] | vless | 188.114.99.99 | 2096 | 1.7 |
-| 19 | 🇺🇸 US | VLESS | @manstervpn #1 [fast] | vless | 151.101.3.8 | 80 | 1.7 |
-| 20 | 🏁RELAY-104.16.174.143-1102 | trojan | 104.16.174.143 | 443 | 1.8 |
+| 1 | 🏳️ 💥Config_jo-214 | vless | ipfast.kingmna.com | 443 | 4.6 |
+| 2 | 🏳️ 💥Config_jo-167 | trojan | ipfast.kingmna.com | 443 | 4.6 |
+| 3 | 🏳️ 💥Config_jo-238 | vless | ipfast.kingmna.com | 443 | 4.7 |
+| 4 | 🏳️ 💥Config_jo-238#1 | vless | 162.159.13.71 | 443 | 4.7 |
+| 5 | 🏳️ 💥Config_jo-181 | trojan | 167.82.64.7 | 443 | 4.8 |
+| 6 | 🏁RELAY-162.159.15.39-0800 | trojan | 162.159.15.39 | 8443 | 4.8 |
+| 7 | 🏳️ 💥Config_jo-258 | vless | chatgpt.com | 8443 | 4.8 |
+| 8 | 🏁RELAY-104.18.152.149-0863 | trojan | 104.18.152.149 | 443 | 4.8 |
+| 9 | 🇺🇸 US | VLESS | @Proxymelimon #2 [fast] | vless | ipfast.kingmna.com | 443 | 4.8 |
+| 10 | 🇨🇦 CA | VLESS | @jokerv2ray #1 [fast] | vless | 23.227.60.12 | 2096 | 4.8 |
+| 11 | 🇺🇸 US | VLESS | @minovpnch #1 [fast] | vless | 151.101.129.203 | 443 | 4.8 |
+| 12 | 🇸🇪 SE | VLESS | @minovpnch #1 [fast] | vless | 185.146.173.200 | 8880 | 4.8 |
+| 13 | 🇽🇽 XX | VLESS | @nepo_v2ray #5 [fast] | vless | 198.41.202.5 | 2083 | 4.8 |
+| 14 | 🇺🇸 US | VLESS | @buffalo_vpn #1 [fast] | vless | 199.232.0.177 | 443 | 4.8 |
+| 15 | 🇺🇸 US | VLESS | @manstervpn #1 [fast] | vless | 151.101.3.8 | 80 | 4.8 |
+| 16 | 🇽🇽 XX | VLESS | @manstervpn #4 [fast] | vless | 104.16.60.8 | 443 | 4.8 |
+| 17 | 🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast] | vless | 104.21.12.150 | 8443 | 4.8 |
+| 18 | 🇸🇪 SE | VLESS | @realvpnmaster #5 [fast] | vless | 185.146.173.185 | 2095 | 4.8 |
+| 19 | 🏁RELAY-1.1.1.1-0651 | vmess | 1.1.1.1 | 443 | 4.9 |
+| 20 | 🏁RELAY-104.18.42.163-0393 | vmess | www.shopify.com | 443 | 4.9 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
