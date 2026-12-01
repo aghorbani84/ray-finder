@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-11-30 08:34:22 UTC
+**Run timestamp:** 2026-12-01 02:20:10 UTC
 
 ## Subscription publisher
 
@@ -12,53 +12,52 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 6162 |
-| Parsed successfully | 4393 |
-| After cleaning/dedupe | 3449 |
-| TCP-reachable | 1142 |
+| Raw configs fetched | 6084 |
+| Parsed successfully | 4324 |
+| After cleaning/dedupe | 3437 |
+| TCP-reachable | 1117 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 347 | 2 | 0 |
-| R3ZARAHIMI | 1246 | 2 | 0 |
-| mahdibland | 4569 | 4 | 0 |
+| PSG | 337 | 2 | 0 |
+| R3ZARAHIMI | 1163 | 2 | 0 |
+| mahdibland | 4584 | 4 | 0 |
 
 ## Protocols in final selection
 
 | Protocol | Nodes |
 |---|---|
-| vless | 77 |
+| vless | 78 |
 | vmess | 25 |
 | trojan | 25 |
 | ss | 22 |
-| hysteria2 | 1 |
 
 ## Top 20 fastest nodes (TCP connect, ms)
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-232 | vless | chatgpt.com | 8443 | 5.9 |
-| 2 | 🏳️ 💥Config_jo-215 | vless | helcf.shop-goldserver.shop | 8443 | 5.9 |
-| 3 | 🏁RELAY-104.18.42.163-0394 | vmess | www.shopify.com | 443 | 6.0 |
-| 4 | 🏁RELAY-104.26.3.161-1201 | vmess | America.com | 443 | 6.0 |
-| 5 | 🏳️ 💥Config_jo-245 | vless | www.speedtest.net | 2086 | 6.0 |
-| 6 | 🇨🇿 CZ | VMESS | @freev2rays #1 [fast] | vmess | time.is | 443 | 6.0 |
-| 7 | 🇽🇽 XX | VLESS | @mester_v2ray #5 [fast] | vless | 188.114.99.91 | 443 | 6.0 |
-| 8 | 🏁RELAY-172.67.222.46-0388 | vmess | 172.67.222.46 | 80 | 6.1 |
-| 9 | 🇽🇽 XX | VLESS | @miov2ray #1 [fast] | vless | 104.21.28.62 | 443 | 6.1 |
-| 10 | 🇸🇪 SE | VLESS | @free_vip3 #6 [fast] | vless | 185.146.173.58 | 8080 | 6.1 |
-| 11 | 🇨🇦 CA | VLESS | @goldenshiinevpn #1 [fast] | vless | 104.31.16.36 | 443 | 6.1 |
-| 12 | 🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast] | vless | 104.21.12.150 | 8443 | 6.1 |
-| 13 | 🇸🇪 SE | VLESS | @realvpnmaster #1 [fast] | vless | 185.146.173.185 | 2095 | 6.1 |
-| 14 | 🏁RELAY-23.227.38.11-0621 | trojan | 23.227.38.11 | 443 | 6.2 |
-| 15 | 🏁RELAY-172.64.157.230-0804 | trojan | 172.64.157.230 | 443 | 6.2 |
-| 16 | 🏁RELAY-172.64.148.248-0837 | trojan | 172.64.148.248 | 8443 | 6.2 |
-| 17 | 🏁RELAY-104.16.174.46-0902 | trojan | 104.16.174.46 | 443 | 6.2 |
-| 18 | 🇨🇦231589 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 172.67.156.121 | 443 | 6.2 |
-| 19 | 🏁RELAY-104.16.174.34-1036 | trojan | 104.16.174.34 | 443 | 6.2 |
-| 20 | 🏁RELAY-188.114.97.111-5925 | vmess | 188.114.97.111 | 443 | 6.2 |
+| 1 | 🏳️ 💥Config_jo-203 | vless | 104.16.250.250 | 8443 | 4.6 |
+| 2 | 🏳️ 💥Config_jo-214#1 | vless | ipfast.kingmna.com | 443 | 4.6 |
+| 3 | 🇽🇽 XX | VLESS | @iranvipnet #1 [fast] | vless | visa.org | 2052 | 4.6 |
+| 4 | 🇩🇪@FreakConfig | vmess | 172.67.156.121 | 443 | 4.7 |
+| 5 | 🏳️ 💥Config_jo-164 | trojan | 146.75.59.186 | 443 | 4.7 |
+| 6 | 🏁RELAY-188.114.97.111-5925 | vmess | 188.114.97.111 | 443 | 4.7 |
+| 7 | 🇺🇸US-165.215.250.14-0961 | trojan | 165.215.250.14 | 443 | 4.7 |
+| 8 | 🏁RELAY-172.67.215.250-0345 | vmess | hk80.sanfen001.pics | 80 | 4.7 |
+| 9 | 🏳️ 💥Config_jo-224 | vless | ipfast.kingmna.com | 443 | 4.7 |
+| 10 | 🏁RELAY-104.18.42.163-0394 | vmess | www.shopify.com | 443 | 4.7 |
+| 11 | 🇺🇸 US | VLESS | @outline_ir #1 [fast] | vless | 146.75.59.186 | 443 | 4.7 |
+| 12 | 🇺🇸 US | VMESS | @mi_pn_official #2 [fast] | vmess | 172.67.71.160 | 443 | 4.7 |
+| 13 | 🇽🇽 XX | VLESS | @merdesert #1 [fast] | vless | 104.21.60.171 | 443 | 4.7 |
+| 14 | 🏁RELAY-104.18.152.159-0876 | trojan | 104.18.152.159 | 443 | 4.8 |
+| 15 | 🏳️ 💥Config_jo-191 | vless | 104.21.94.203 | 443 | 4.8 |
+| 16 | 🏳️ 💥Config_jo-238#1 | vless | 162.159.13.71 | 443 | 4.8 |
+| 17 | 🏳️ 💥Config_jo-270 | vless | 162.159.82.95 | 443 | 4.8 |
+| 18 | 🇺🇸 💥Config_jo-278 | vless | render.com | 2053 | 4.8 |
+| 19 | 🇽🇽 XX | VLESS | @iran_access #5 [fast] | vless | 104.18.1.125 | 2086 | 4.8 |
+| 20 | 🇨🇦 CA | VLESS | @mastervpnshop1 #1 [fast] | vless | 104.31.16.65 | 2096 | 4.8 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
