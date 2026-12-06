@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-06 07:42:53 UTC
+**Run timestamp:** 2026-12-06 20:38:38 UTC
 
 ## Subscription publisher
 
@@ -12,19 +12,19 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 6082 |
-| Parsed successfully | 4435 |
-| After cleaning/dedupe | 3518 |
-| TCP-reachable | 1170 |
+| Raw configs fetched | 6095 |
+| Parsed successfully | 4424 |
+| After cleaning/dedupe | 3519 |
+| TCP-reachable | 1152 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 340 | 2 | 0 |
-| R3ZARAHIMI | 1206 | 2 | 0 |
-| mahdibland | 4536 | 4 | 0 |
+| PSG | 341 | 2 | 0 |
+| R3ZARAHIMI | 1202 | 2 | 0 |
+| mahdibland | 4552 | 4 | 0 |
 
 ## Protocols in final selection
 
@@ -39,25 +39,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🇺🇸 US | VLESS | @msv2raynp #1 [fast] | vless | 151.101.64.155 | 80 | 5.1 |
-| 2 | 🏳️ 💥Config_jo-177#1 | trojan | 167.82.64.7 | 443 | 5.1 |
-| 3 | 🏁RELAY-190.93.246.4-0429 | vmess | 190.93.246.4 | 443 | 5.2 |
-| 4 | 🏳️ 💥Config_jo-171 | vless | ipfast.kingmna.com | 443 | 5.2 |
-| 5 | 🇽🇽 XX | VLESS | @prrofile_purple #1 [fast] | vless | 188.114.97.6 | 443 | 5.2 |
-| 6 | 🇺🇸 US | VLESS | @kafing_2 #1 [fast] | vless | speedtest.net | 80 | 5.2 |
-| 7 | 🇽🇽 XX | VLESS | @kafing_2 #3 [fast] | vless | creativecommons.org | 443 | 5.2 |
-| 8 | 🇺🇸 US | VLESS | @bored_vpn #1 [fast] | vless | ipfast.kingmna.com | 443 | 5.2 |
-| 9 | 🇺🇸 US | VLESS | @minovpnch #1 [fast] | vless | 151.101.129.203 | 443 | 5.2 |
-| 10 | 🇸🇪 SE | VLESS | @free_vip3 #5 [fast] | vless | 185.146.173.58 | 8080 | 5.2 |
-| 11 | 🇨🇦233736 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 188.114.96.1 | 443 | 5.3 |
-| 12 | 🏁RELAY-104.21.91.112-4764 | trojan | kr1.sanfen001.pics | 443 | 5.3 |
-| 13 | 🇩🇪@FreakConfig | vmess | www.gptcloudai.com | 443 | 5.3 |
-| 14 | 🏁RELAY-203.30.189.191-0404 | vmess | 203.30.189.191 | 443 | 5.3 |
-| 15 | 🏁RELAY-104.18.6.82-0461 | vmess | 104.18.6.82 | 443 | 5.3 |
-| 16 | 🏁RELAY-104.21.43.81-0718 | vmess | cg1c14.waimaojd.com | 443 | 5.3 |
-| 17 | 🇦🇺 AU | VMESS | @serverv2ray00 #1 [fast] | vmess | 162.159.135.79 | 443 | 5.3 |
-| 18 | 🏳️ 💥Config_jo-189 | vless | 172.64.150.28 | 443 | 5.3 |
-| 19 | 🏳️ 💥Config_jo-213#2 | vless | a.55-p1.kdns.fr | 443 | 5.3 |
-| 20 | 🏳️ 💥Config_jo-249 | vless | thumbs.plumstatic.com | 443 | 5.3 |
+| 1 | 🇺🇸 US | VLESS | @goldenshiinevpn #1 [fast] | vless | 104.31.16.36 | 443 | 5.0 |
+| 2 | 🇩🇪 DE | VMESS | @ir_netproxy #1 [fast] | vmess | 172.67.207.114 | 443 | 5.1 |
+| 3 | 🏳️ 💥Config_jo-208 | vless | 104.24.92.11 | 2087 | 5.1 |
+| 4 | 🏳️ 💥Config_jo-254 | vless | elliot.ns.cloudflare.com | 443 | 5.1 |
+| 5 | 🇽🇽 XX | VLESS | @lockey_vpn #5 [fast] | vless | www.speedtest.net | 8880 | 5.1 |
+| 6 | 🇺🇸 US | VLESS | @bored_vpn #1 [fast] | vless | ipfast.kingmna.com | 443 | 5.1 |
+| 7 | 🏁RELAY-23.227.38.11-0732 | trojan | 23.227.38.11 | 443 | 5.2 |
+| 8 | 🏁RELAY-172.67.222.46-0441 | vmess | 172.67.222.46 | 80 | 5.2 |
+| 9 | 🏁RELAY-172.64.53.74-0920 | trojan | 172.64.53.74 | 443 | 5.2 |
+| 10 | 🏁RELAY-172.67.190.164-0451 | vmess | 172.67.190.164 | 443 | 5.2 |
+| 11 | 🏁RELAY-141.193.213.21-0926 | trojan | blog.webex.com | 443 | 5.2 |
+| 12 | 🇺🇸 US | VMESS | @proxy48 #1 [fast] | vmess | 188.114.97.3 | 443 | 5.2 |
+| 13 | 🏁RELAY-104.26.15.137-1129 | trojan | 104.26.15.137 | 443 | 5.2 |
+| 14 | 🏁RELAY-104.18.152.208-1140 | trojan | 104.18.152.208 | 443 | 5.2 |
+| 15 | 🏳️ 💥Config_jo-215 | vless | ipfast.kingmna.com | 443 | 5.2 |
+| 16 | 🏁RELAY-104.16.174.34-1147 | trojan | 104.16.174.34 | 443 | 5.2 |
+| 17 | 🏳️ 💥Config_jo-213 | vless | 8.6.112.4 | 443 | 5.2 |
+| 18 | 🏳️ 💥Config_jo-215#1 | vless | chatgpt.com | 443 | 5.2 |
+| 19 | 🏳️ 💥Config_jo-247 | vless | Support.zoom.us | 80 | 5.2 |
+| 20 | 🏳️ 💥Config_jo-248 | vless | pub.plumstatic.com | 443 | 5.2 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
