@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-08 02:09:58 UTC
+**Run timestamp:** 2026-12-08 18:38:39 UTC
 
 ## Subscription publisher
 
@@ -12,10 +12,10 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 6190 |
-| Parsed successfully | 4375 |
-| After cleaning/dedupe | 3459 |
-| TCP-reachable | 1127 |
+| Raw configs fetched | 6241 |
+| Parsed successfully | 4402 |
+| After cleaning/dedupe | 3466 |
+| TCP-reachable | 1132 |
 | Selected for output | 150 |
 
 ## Per-source results
@@ -23,8 +23,8 @@
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
 | PSG | 343 | 2 | 0 |
-| R3ZARAHIMI | 1259 | 2 | 0 |
-| mahdibland | 4588 | 4 | 0 |
+| R3ZARAHIMI | 1276 | 2 | 0 |
+| mahdibland | 4622 | 4 | 0 |
 
 ## Protocols in final selection
 
@@ -39,25 +39,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🇺🇸 US | VLESS | @deli_servers #1 [fast] | vless | www.gcore.com | 80 | 5.0 |
-| 2 | 🏳️ 💥Config_jo-177#1 | trojan | 167.82.64.7 | 443 | 5.2 |
-| 3 | 🏳️ 💥Config_jo-207 | vless | 172.64.155.209 | 8443 | 5.2 |
-| 4 | 🇺🇸 US | VLESS | @kafing_2 #2 [fast] | vless | speedtest.net | 80 | 5.2 |
-| 5 | 🇽🇽 XX | VLESS | @ai_duet #1 [fast] | vless | 104.16.7.70 | 2095 | 5.2 |
-| 6 | 🇺🇸 ConfigV2RayNG | vmess | 172.64.155.209 | 8443 | 5.3 |
-| 7 | 🏁RELAY-141.193.213.20-0437 | vmess | news.microsoft.com | 443 | 5.3 |
-| 8 | 🇺🇸US-198.62.62.23-0945 | trojan | 198.62.62.23 | 443 | 5.3 |
-| 9 | 🇽🇽 XX | VLESS | @lockey_vpn #6 [fast] | vless | www.speedtest.net | 8880 | 5.3 |
-| 10 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 5.3 |
-| 11 | 🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast] | vless | securitytrails.com | 443 | 5.3 |
-| 12 | 🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast] | vless | 104.21.12.150 | 8443 | 5.3 |
-| 13 | 🇽🇽 XX | VLESS | @goldenshiinevpn #2 [fast] | vless | cdnjs.com | 8880 | 5.3 |
-| 14 | 🇺🇸 0126 | Join➡️@ConfigV2RayNG | vmess | 104.17.77.77 | 8443 | 5.4 |
-| 15 | 🏁RELAY-188.164.248.122-0850 | trojan | 188.164.248.122 | 443 | 5.4 |
-| 16 | 🏁RELAY-172.67.222.46-0441 | vmess | 172.67.222.46 | 80 | 5.4 |
-| 17 | 🏁RELAY-172.67.74.2-0923 | trojan | 172.67.74.2 | 443 | 5.4 |
-| 18 | 🏁RELAY-188.114.99.137-0448 | vmess | 188.114.99.137 | 443 | 5.4 |
-| 19 | 🏁RELAY-104.18.40.66-0893 | trojan | cmcc.cloudflare.seeck.cn | 443 | 5.4 |
-| 20 | 🏁RELAY-104.18.42.163-0449 | vmess | 104.18.42.163 | 443 | 5.4 |
+| 1 | 🇺🇸 US | VLESS | @netmellianti #1 [fast] | vless | 23.235.33.98 | 80 | 0.9 |
+| 2 | 🇺🇸 US | VLESS | @kafing_2 #2 [fast] | vless | speedtest.net | 80 | 1.0 |
+| 3 | 🇺🇸 US | VLESS | @manstervpn #1 [fast] | vless | 151.101.3.8 | 80 | 1.0 |
+| 4 | 🏳️ 💥Config_jo-203 | vless | ipfast.kingmna.com | 443 | 1.1 |
+| 5 | 🇺🇸 US | VLESS | @deli_servers #1 [fast] | vless | www.gcore.com | 80 | 1.1 |
+| 6 | 🇺🇸 US | VLESS | @minovpnch #1 [fast] | vless | 151.101.129.203 | 443 | 1.2 |
+| 7 | 🏳️ 💥Config_jo-215 | vless | ipfast.kingmna.com | 443 | 1.3 |
+| 8 | 🇺🇸 US | VLESS | @kafing_2 #1 [fast] | vless | speedtest.net | 80 | 1.3 |
+| 9 | 🇺🇸 US | VLESS | @bored_vpn #1 [fast] | vless | ipfast.kingmna.com | 443 | 1.3 |
+| 10 | 🇺🇸 US | VLESS | @buffalo_vpn #1 [fast] | vless | 199.232.0.177 | 443 | 1.3 |
+| 11 | 🏳️ 💥Config_jo-178 | trojan | 199.232.78.159 | 443 | 1.4 |
+| 12 | 🇺🇸 US | VLESS | @minovpnch #2 [fast] | vless | 151.101.66.219 | 443 | 1.4 |
+| 13 | 🏳️ 💥Config_jo-177 | trojan | 167.82.76.7 | 443 | 1.5 |
+| 14 | 🇺🇸US-129.146.99.65-0588 | trojan | starlink-us7.6send.com | 443 | 1.5 |
+| 15 | 🇺🇸US-80.66.196.231-0896 | trojan | 80.66.196.231 | 443 | 1.5 |
+| 16 | 🇽🇽 XX | VLESS | @mester_v2ray #6 [fast] | vless | www.speedtest.net | 443 | 1.5 |
+| 17 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 1.5 |
+| 18 | 🇽🇽 XX | VLESS | @nepo_v2ray #5 [fast] | vless | 198.41.202.5 | 2083 | 1.5 |
+| 19 | 🏁RELAY-141.101.114.134-0386 | vmess | 141.101.114.134 | 443 | 1.6 |
+| 20 | 🏁RELAY-104.18.42.163-0448 | vmess | www.shopify.com | 443 | 1.6 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
