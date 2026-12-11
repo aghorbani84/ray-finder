@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-10 22:56:14 UTC
+**Run timestamp:** 2026-12-11 15:16:36 UTC
 
 ## Subscription publisher
 
@@ -12,52 +12,53 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 6218 |
-| Parsed successfully | 4504 |
-| After cleaning/dedupe | 3534 |
-| TCP-reachable | 1111 |
+| Raw configs fetched | 6395 |
+| Parsed successfully | 4551 |
+| After cleaning/dedupe | 3531 |
+| TCP-reachable | 1120 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 348 | 2 | 0 |
-| R3ZARAHIMI | 1336 | 2 | 0 |
-| mahdibland | 4534 | 4 | 0 |
+| PSG | 353 | 2 | 0 |
+| R3ZARAHIMI | 1436 | 2 | 0 |
+| mahdibland | 4606 | 4 | 0 |
 
 ## Protocols in final selection
 
 | Protocol | Nodes |
 |---|---|
-| vless | 78 |
-| vmess | 25 |
-| trojan | 25 |
+| vless | 77 |
+| vmess | 24 |
+| trojan | 24 |
 | ss | 22 |
+| hysteria2 | 3 |
 
 ## Top 20 fastest nodes (TCP connect, ms)
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-203 | vless | ipfast.kingmna.com | 443 | 0.8 |
-| 2 | 🏳️ 💥Config_jo-180 | trojan | ipfast.kingmna.com | 443 | 0.9 |
-| 3 | 🏳️ 💥Config_jo-264 | vless | aisplay.ais.co.th | 80 | 0.9 |
-| 4 | 🇺🇸 US | VLESS | @manstervpn #1 [fast] | vless | 151.101.3.8 | 80 | 0.9 |
-| 5 | 🇺🇸 US | VLESS | @msv2raynp #1 [fast] | vless | 151.101.64.155 | 80 | 1.0 |
-| 6 | 🇺🇸 US | VLESS | @prrofile_purple #2 [fast] | vless | 199.232.78.159 | 443 | 1.1 |
-| 7 | 🇺🇸 US | VLESS | @minovpnch #2 [fast] | vless | 151.101.66.219 | 443 | 1.1 |
-| 8 | 🇺🇸 US | VLESS | @kafing_2 #1 [fast] | vless | speedtest.net | 80 | 1.2 |
-| 9 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 1.2 |
-| 10 | 🇺🇸 US | VLESS | @minovpnch #1 [fast] | vless | 151.101.129.203 | 443 | 1.2 |
-| 11 | 🏳️ 💥Config_jo-215 | vless | ipfast.kingmna.com | 443 | 1.3 |
-| 12 | 🇺🇸 US | VLESS | @buffalo_vpn #1 [fast] | vless | 199.232.0.177 | 443 | 1.3 |
-| 13 | 🇺🇸 US | VLESS | @deli_servers #1 [fast] | vless | www.gcore.com | 80 | 1.4 |
-| 14 | 🏁RELAY-104.18.152.219-0914 | trojan | 104.18.152.219 | 443 | 1.5 |
-| 15 | 🏳️ 💥Config_jo-273#1 | vless | static.plumstatic.com | 443 | 1.5 |
-| 16 | 🇽🇽 XX | VLESS | @ai_duet #3 [fast] | vless | 173.245.59.191 | 8443 | 1.5 |
-| 17 | 🇽🇽 XX | VLESS | @customizev2ray #5 [fast] | vless | 188.114.98.224 | 2095 | 1.5 |
-| 18 | 🇽🇽 XX | VLESS | @iranproxypro #1 [fast] | vless | www.speedtest.net | 443 | 1.5 |
-| 19 | 🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast] | vless | www.speedtest.net | 80 | 1.5 |
-| 20 | 🇺🇸 0524 | Join➡️@ConfigV2RayNG | vmess | nomino.11hi8itbaf.workers.dev | 443 | 1.6 |
+| 1 | 🏳️ 💥Config_jo-177 | trojan | 167.82.76.7 | 443 | 5.1 |
+| 2 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 5.2 |
+| 3 | 🇺🇸 0085 | Join➡️ConfigV2RayNG | vmess | 172.64.80.1 | 8443 | 5.3 |
+| 4 | 🏳️ 💥Config_jo-203 | vless | ipfast.kingmna.com | 443 | 5.3 |
+| 5 | 🏳️ 💥Config_jo-178 | trojan | 199.232.78.159 | 443 | 5.3 |
+| 6 | 🇽🇽 XX | VLESS | @lockey_vpn #4 [fast] | vless | www.speedtest.net | 8880 | 5.3 |
+| 7 | 🇺🇸 US | VLESS | @serverv2ray00 #2 [fast] | vless | 162.159.135.79 | 443 | 5.3 |
+| 8 | 🇺🇸 US | VLESS | @buffalo_vpn #1 [fast] | vless | 199.232.0.177 | 443 | 5.3 |
+| 9 | 🇨🇦@FreakConfig | vmess | 172.64.145.93 | 443 | 5.4 |
+| 10 | 🇺🇸 💥Config_jo-278 | vless | sapatapanel-production-9b067995.up.railway.app | 443 | 5.4 |
+| 11 | 🇺🇸 US | VLESS | @netmellianti #1 [fast] | vless | 23.235.33.98 | 80 | 5.4 |
+| 12 | 🇺🇸 US | VLESS | @minovpnch #2 [fast] | vless | 151.101.66.219 | 443 | 5.4 |
+| 13 | 🇺🇸 0126 | Join➡️@ConfigV2RayNG | vmess | 104.17.77.77 | 8443 | 5.5 |
+| 14 | 🏁RELAY-141.101.114.134-0385 | vmess | 141.101.114.134 | 443 | 5.5 |
+| 15 | 🏳️ 💥Config_jo-254 | vless | elliot.ns.cloudflare.com | 443 | 5.5 |
+| 16 | 🏳️ 💥Config_jo-269 | vless | data.plumstatic.com | 443 | 5.5 |
+| 17 | 🇽🇽 XX | VLESS | @lockey_vpn #1 [fast] | vless | www.speedtest.net | 8880 | 5.5 |
+| 18 | 🇺🇸 US | VLESS | @msv2raynp #1 [fast] | vless | 151.101.64.155 | 80 | 5.5 |
+| 19 | 🇺🇸 US | VLESS | @manstervpn #1 [fast] | vless | 151.101.3.8 | 80 | 5.5 |
+| 20 | 🏁RELAY-173.245.58.183-0873 | trojan | 173.245.58.183 | 8443 | 5.6 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
