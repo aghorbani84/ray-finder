@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-11 15:16:36 UTC
+**Run timestamp:** 2026-12-12 09:42:51 UTC
 
 ## Subscription publisher
 
@@ -12,53 +12,53 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 6395 |
-| Parsed successfully | 4551 |
-| After cleaning/dedupe | 3531 |
-| TCP-reachable | 1120 |
+| Raw configs fetched | 6443 |
+| Parsed successfully | 4607 |
+| After cleaning/dedupe | 3562 |
+| TCP-reachable | 1180 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 353 | 2 | 0 |
-| R3ZARAHIMI | 1436 | 2 | 0 |
-| mahdibland | 4606 | 4 | 0 |
+| PSG | 337 | 2 | 0 |
+| R3ZARAHIMI | 1515 | 2 | 0 |
+| mahdibland | 4591 | 4 | 0 |
 
 ## Protocols in final selection
 
 | Protocol | Nodes |
 |---|---|
 | vless | 77 |
-| vmess | 24 |
-| trojan | 24 |
+| vmess | 25 |
+| trojan | 25 |
 | ss | 22 |
-| hysteria2 | 3 |
+| hysteria2 | 1 |
 
 ## Top 20 fastest nodes (TCP connect, ms)
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-177 | trojan | 167.82.76.7 | 443 | 5.1 |
-| 2 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 5.2 |
-| 3 | 🇺🇸 0085 | Join➡️ConfigV2RayNG | vmess | 172.64.80.1 | 8443 | 5.3 |
-| 4 | 🏳️ 💥Config_jo-203 | vless | ipfast.kingmna.com | 443 | 5.3 |
-| 5 | 🏳️ 💥Config_jo-178 | trojan | 199.232.78.159 | 443 | 5.3 |
-| 6 | 🇽🇽 XX | VLESS | @lockey_vpn #4 [fast] | vless | www.speedtest.net | 8880 | 5.3 |
-| 7 | 🇺🇸 US | VLESS | @serverv2ray00 #2 [fast] | vless | 162.159.135.79 | 443 | 5.3 |
-| 8 | 🇺🇸 US | VLESS | @buffalo_vpn #1 [fast] | vless | 199.232.0.177 | 443 | 5.3 |
-| 9 | 🇨🇦@FreakConfig | vmess | 172.64.145.93 | 443 | 5.4 |
-| 10 | 🇺🇸 💥Config_jo-278 | vless | sapatapanel-production-9b067995.up.railway.app | 443 | 5.4 |
-| 11 | 🇺🇸 US | VLESS | @netmellianti #1 [fast] | vless | 23.235.33.98 | 80 | 5.4 |
-| 12 | 🇺🇸 US | VLESS | @minovpnch #2 [fast] | vless | 151.101.66.219 | 443 | 5.4 |
-| 13 | 🇺🇸 0126 | Join➡️@ConfigV2RayNG | vmess | 104.17.77.77 | 8443 | 5.5 |
-| 14 | 🏁RELAY-141.101.114.134-0385 | vmess | 141.101.114.134 | 443 | 5.5 |
-| 15 | 🏳️ 💥Config_jo-254 | vless | elliot.ns.cloudflare.com | 443 | 5.5 |
-| 16 | 🏳️ 💥Config_jo-269 | vless | data.plumstatic.com | 443 | 5.5 |
-| 17 | 🇽🇽 XX | VLESS | @lockey_vpn #1 [fast] | vless | www.speedtest.net | 8880 | 5.5 |
-| 18 | 🇺🇸 US | VLESS | @msv2raynp #1 [fast] | vless | 151.101.64.155 | 80 | 5.5 |
-| 19 | 🇺🇸 US | VLESS | @manstervpn #1 [fast] | vless | 151.101.3.8 | 80 | 5.5 |
-| 20 | 🏁RELAY-173.245.58.183-0873 | trojan | 173.245.58.183 | 8443 | 5.6 |
+| 1 | 🏳️ 💥Config_jo-214 | vless | 104.16.10.72 | 443 | 5.8 |
+| 2 | 🇺🇸 US | VLESS | @novinology #1 [fast] | vless | 104.31.16.65 | 2095 | 5.8 |
+| 3 | ConfigV2RayNG | vmess | 104.21.57.84 | 8443 | 5.9 |
+| 4 | 🏁RELAY-172.67.215.250-0421 | vmess | hk80.sanfen001.pics | 80 | 5.9 |
+| 5 | 🏳️ 💥Config_jo-248 | vless | pub.plumstatic.com | 443 | 5.9 |
+| 6 | 🏳️ 💥Config_jo-272#1 | vless | mirror.plumstatic.com | 443 | 5.9 |
+| 7 | 🇽🇽 XX | VLESS | @lockey_vpn #1 [fast] | vless | www.speedtest.net | 8880 | 5.9 |
+| 8 | 🇺🇸 US | VLESS | @serverv2ray00 #1 [fast] | vless | visa.com | 8443 | 5.9 |
+| 9 | 🏳️ 💥Config_jo-179 | trojan | 188.114.97.0 | 443 | 6.0 |
+| 10 | 🏁RELAY-188.114.97.4-1018 | trojan | 188.114.97.4 | 443 | 6.0 |
+| 11 | 🏳️ 💥Config_jo-188#1 | vless | 8.6.112.0 | 443 | 6.0 |
+| 12 | 🏳️ 💥Config_jo-201#1 | vless | fr-free.vallystream.com | 443 | 6.0 |
+| 13 | 🇽🇽 XX | VLESS | @iranproxypro #4 [fast] | vless | www.speedtest.net | 443 | 6.0 |
+| 14 | 🏁RELAY-172.67.201.7-7542 | ss | passconf.xyz | 8080 | 6.1 |
+| 15 | 🏁RELAY-172.67.215.250-5105 | trojan | kr2.sanfen001.pics | 443 | 6.1 |
+| 16 | 🏳️ 💥Config_jo-200 | vless | 104.18.12.178 | 443 | 6.1 |
+| 17 | 🏳️ 💥Config_jo-202#1 | vless | kfz.enzonic.dev | 443 | 6.1 |
+| 18 | 🏳️ 💥Config_jo-264 | vless | aisplay.ais.co.th | 80 | 6.1 |
+| 19 | 🏳️ 💥Config_jo-275 | vless | s3.plumstatic.com | 443 | 6.1 |
+| 20 | 🇺🇸 US | VLESS | @mastervpnshop1 #1 [fast] | vless | 104.31.16.65 | 2096 | 6.1 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
