@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-15 14:01:41 UTC
+**Run timestamp:** 2026-12-16 08:40:35 UTC
 
 ## Subscription publisher
 
@@ -12,18 +12,18 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 7452 |
-| Parsed successfully | 5564 |
-| After cleaning/dedupe | 4000 |
-| TCP-reachable | 1511 |
+| Raw configs fetched | 7598 |
+| Parsed successfully | 5715 |
+| After cleaning/dedupe | 4051 |
+| TCP-reachable | 1495 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 334 | 2 | 0 |
-| R3ZARAHIMI | 2497 | 2 | 0 |
+| PSG | 321 | 2 | 0 |
+| R3ZARAHIMI | 2656 | 2 | 0 |
 | mahdibland | 4621 | 4 | 0 |
 
 ## Protocols in final selection
@@ -40,25 +40,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-201 | vless | dev.rivenbrook.com | 22 | 5.8 |
-| 2 | 🏁RELAY-190.93.245.2-0038 | vmess | 190.93.245.2 | 443 | 5.9 |
-| 3 | 🏳️ 💥Config_jo-258 | vless | 199.181.197.1 | 2083 | 5.9 |
-| 4 | 🏳️ 💥Config_jo-292 | vless | 104.19.229.21 | 2095 | 5.9 |
-| 5 | 🇸🇪 SE | VLESS | @realvpnmaster #5 [fast] | vless | 185.146.173.185 | 2095 | 5.9 |
-| 6 | 🏁RELAY-104.16.72.101-0861 | trojan | 104.16.72.101 | 443 | 6.0 |
-| 7 | 🏁RELAY-104.16.73.213-1029 | trojan | ip.myip2.qzz.io | 443 | 6.0 |
-| 8 | 🇸🇪 SE | VLESS | @free_vip3 #6 [fast] | vless | 185.146.173.58 | 8080 | 6.0 |
-| 9 | 🏁RELAY-104.16.174.117-1041 | trojan | 104.16.174.117 | 443 | 6.1 |
-| 10 | 🏳️ 💥Config_jo-205#1 | vless | 188.164.248.143 | 443 | 6.1 |
-| 11 | 🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast] | vless | securitytrails.com | 443 | 6.1 |
-| 12 | 🇸🇪 SE | VLESS | @free_vip3 #4 [fast] | vless | 185.146.173.58 | 8080 | 6.1 |
-| 13 | 🏁RELAY-203.30.189.191-0360 | vmess | 203.30.189.191 | 443 | 6.2 |
-| 14 | 🏁RELAY-104.18.16.77-0707 | vmess | hgtrojan.zabc.net | 2083 | 6.2 |
-| 15 | 🏁RELAY-104.16.174.34-1091 | trojan | 104.16.174.34 | 443 | 6.2 |
-| 16 | 🏳️ 💥Config_jo-291 | vless | 104.18.139.67 | 2095 | 6.2 |
-| 17 | 🇸🇪 SE | VLESS | @free_vip3 #5 [fast] | vless | 185.146.173.58 | 8080 | 6.2 |
-| 18 | 🇸🇪 SE | VLESS | @realvpnmaster #4 [fast] | vless | 185.146.173.237 | 80 | 6.2 |
-| 19 | 🏁RELAY-188.164.248.122-0863 | trojan | 188.164.248.122 | 443 | 6.3 |
-| 20 | 🏁RELAY-104.16.174.143-1081 | trojan | 104.16.174.143 | 443 | 6.3 |
+| 1 | 🇺🇸 💥Config_jo-245#2 | vless | vl.005.node-for-bigairport.com | 443 | 1.7 |
+| 2 | 🇺🇸 💥Config_jo-246#1 | vless | vl.030.node-for-bigairport.com | 443 | 2.0 |
+| 3 | 🏳️ 💥Config_jo-253 | vless | 172.64.150.13 | 2083 | 6.1 |
+| 4 | 🏁RELAY-141.101.114.31-0392 | vmess | 141.101.114.31 | 443 | 6.1 |
+| 5 | 🏁RELAY-104.18.152.133-0942 | trojan | 104.18.152.133 | 443 | 6.1 |
+| 6 | 🇨🇿 CZ | VMESS | @freev2rays #1 [fast] | vmess | time.is | 443 | 6.1 |
+| 7 | 🏁RELAY-172.67.215.250-5153 | trojan | jp2.sanfen001.pics | 443 | 6.1 |
+| 8 | 🇽🇽 XX | VLESS | @novinology #2 [fast] | vless | 172.67.156.27 | 2053 | 6.2 |
+| 9 | 🇺🇸 US | VLESS | @novinology #1 [fast] | vless | 104.31.16.65 | 2095 | 6.2 |
+| 10 | 🏁RELAY-173.245.49.10-2183 | vmess | 173.245.49.10 | 8443 | 6.2 |
+| 11 | 🏁RELAY-172.64.146.66-0526 | trojan | www.wto.org | 8443 | 6.2 |
+| 12 | 🇽🇽 XX | VLESS | @merdesert #1 [fast] | vless | 104.21.60.171 | 443 | 6.2 |
+| 13 | 🏁RELAY-172.67.75.206-1357 | vmess | America.com | 443 | 6.2 |
+| 14 | 🏁RELAY-104.21.91.112-5150 | trojan | hk1.sanfen001.pics | 443 | 6.2 |
+| 15 | 🏁RELAY-104.21.91.112-5154 | trojan | kr1.sanfen001.pics | 443 | 6.2 |
+| 16 | 🏳️ 💥Config_jo-186#1 | vless | 162.159.158.225 | 2083 | 6.3 |
+| 17 | @meliproxyy#2 | vmess | www.windowssearchtools.com | 443 | 6.3 |
+| 18 | 🏳️ 💥Config_jo-224 | vless | ip13.shabkhosh.sbs | 443 | 6.3 |
+| 19 | 🏁RELAY-190.93.244.200-0048 | vmess | 190.93.244.200 | 443 | 6.3 |
+| 20 | 🏁RELAY-104.18.152.159-0931 | trojan | 104.18.152.159 | 443 | 6.3 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
