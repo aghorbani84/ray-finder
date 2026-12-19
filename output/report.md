@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-19 05:21:59 UTC
+**Run timestamp:** 2026-12-19 12:21:22 UTC
 
 ## Subscription publisher
 
@@ -12,19 +12,19 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 8442 |
-| Parsed successfully | 6629 |
-| After cleaning/dedupe | 4525 |
-| TCP-reachable | 1874 |
+| Raw configs fetched | 8435 |
+| Parsed successfully | 6618 |
+| After cleaning/dedupe | 4529 |
+| TCP-reachable | 1899 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 336 | 2 | 0 |
-| R3ZARAHIMI | 3440 | 2 | 0 |
-| mahdibland | 4666 | 4 | 0 |
+| PSG | 338 | 2 | 0 |
+| R3ZARAHIMI | 3399 | 2 | 0 |
+| mahdibland | 4698 | 4 | 0 |
 
 ## Protocols in final selection
 
@@ -40,25 +40,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-237#1 | vless | 185.193.30.94 | 2083 | 5.6 |
-| 2 | 🇺🇸 US | VMESS | @mi_pn_official #2 [fast] | vmess | 172.67.71.160 | 443 | 5.7 |
-| 3 | 🏳️ 💥Config_jo-243 | vless | 172.67.74.177 | 2083 | 5.7 |
-| 4 | 🇽🇽 XX | VLESS | @manstervpn #2 [fast] | vless | 172.64.33.212 | 80 | 5.7 |
-| 5 | 🇸🇪 SE | VLESS | @free_vip3 #5 [fast] | vless | 185.146.173.58 | 8080 | 5.7 |
-| 6 | 🇺🇸243157 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 172.64.145.93 | 443 | 5.8 |
-| 7 | 🇩🇪 💥Config_jo-202 | vless | 195.137.226.32 | 443 | 5.8 |
-| 8 | 🏳️ 💥Config_jo-183 | vless | 172.67.159.162 | 443 | 5.8 |
-| 9 | 🏁RELAY-104.17.121.71-0981 | trojan | 104.17.121.71 | 443 | 5.9 |
-| 10 | 🏁RELAY-104.21.91.112-5240 | trojan | hk1.sanfen001.pics | 443 | 5.9 |
-| 11 | 🏳️ 💥Config_jo-172#2 | vless | 104.21.84.217 | 443 | 5.9 |
-| 12 | 🏳️ 💥Config_jo-198#2 | vless | cf.877774.xyz | 443 | 5.9 |
-| 13 | 🇽🇽 XX | VLESS | @novinology #1 [fast] | vless | 104.16.60.79 | 2052 | 5.9 |
-| 14 | 🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast] | vless | sub.shadowsokstes.workers.dev | 2096 | 5.9 |
-| 15 | 🇽🇽 XX | VLESS | @new_proxy_channel #2 [fast] | vless | 188.114.99.99 | 2096 | 5.9 |
-| 16 | 🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast] | vless | www.speedtest.net | 80 | 5.9 |
-| 17 | 🇸🇪 SE | VLESS | @realvpnmaster #3 [fast] | vless | 185.146.173.185 | 2095 | 5.9 |
-| 18 | 🏁RELAY-23.227.38.11-0705 | trojan | 23.227.38.11 | 443 | 6.0 |
-| 19 | 🏳️ 💥Config_jo-202#1 | vless | 154.194.12.251 | 443 | 6.0 |
-| 20 | 🏳️ 💥Config_jo-218#2 | vless | 141.193.213.21 | 2053 | 6.0 |
+| 1 | 🏳️ 💥Config_jo-175 | trojan | 90.98.22.223 | 443 | 1.4 |
+| 2 | 🏳️ 💥Config_jo-261 | vless | ipfaast2.kingmna.com | 443 | 1.5 |
+| 3 | 🏳️ 💥Config_jo-175#1 | trojan | 199.232.78.159 | 443 | 1.6 |
+| 4 | 🏳️ 💥Config_jo-172#1 | trojan | ipfast.kingmna.com | 443 | 1.6 |
+| 5 | 🏳️ 💥Config_jo-211#2 | vless | 199.232.78.160 | 443 | 1.7 |
+| 6 | 🇺🇸 US | VLESS | @buffalo_vpn #1 [fast] | vless | 199.232.0.177 | 443 | 1.7 |
+| 7 | 🏳️ 💥Config_jo-169 | vless | 167.82.66.30 | 443 | 1.8 |
+| 8 | 🏳️ 💥Config_jo-179 | trojan | 90.98.22.143 | 443 | 2.2 |
+| 9 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 2.4 |
+| 10 | 🏳️ 💥Config_jo-198 | vless | ipfaast1.kingmna.com | 443 | 3.0 |
+| 11 | 🏳️ 💥Config_jo-225 | vless | 199.232.78.120 | 443 | 3.0 |
+| 12 | 🏳️ 💥Config_jo-258 | vless | ipfaast1.kingmna.com | 443 | 3.2 |
+| 13 | 🇺🇸 US | VLESS | @minovpnch #1 [fast] | vless | 151.101.129.203 | 443 | 3.2 |
+| 14 | 🏳️ 💥Config_jo-199 | vless | ipfaast2.kingmna.com | 443 | 3.5 |
+| 15 | 🏳️ 💥Config_jo-173#1 | trojan | ipfast.kingmna.com | 443 | 3.6 |
+| 16 | 🇺🇸 US | VLESS | @prrofile_purple #1 [fast] | vless | 199.232.8.223 | 443 | 3.7 |
+| 17 | 🏳️ 💥Config_jo-209 | trojan | 90.98.22.173 | 443 | 3.8 |
+| 18 | 🇺🇸 💥Config_jo-99#3 | ss | 67.220.70.102 | 19999 | 4.6 |
+| 19 | 🏳️ 💥Config_jo-262#1 | vless | ipfaast3.kingmna.com | 443 | 4.6 |
+| 20 | 🇺🇸US-95.215.201.18-0157 | ss | 95.215.201.18 | 19999 | 5.4 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
