@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-19 12:21:22 UTC
+**Run timestamp:** 2026-12-19 21:26:24 UTC
 
 ## Subscription publisher
 
@@ -12,18 +12,18 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 8435 |
-| Parsed successfully | 6618 |
-| After cleaning/dedupe | 4529 |
-| TCP-reachable | 1899 |
+| Raw configs fetched | 8449 |
+| Parsed successfully | 6635 |
+| After cleaning/dedupe | 4550 |
+| TCP-reachable | 1953 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 338 | 2 | 0 |
-| R3ZARAHIMI | 3399 | 2 | 0 |
+| PSG | 333 | 2 | 0 |
+| R3ZARAHIMI | 3418 | 2 | 0 |
 | mahdibland | 4698 | 4 | 0 |
 
 ## Protocols in final selection
@@ -31,34 +31,34 @@
 | Protocol | Nodes |
 |---|---|
 | vless | 77 |
-| vmess | 24 |
-| trojan | 24 |
+| vmess | 25 |
+| trojan | 25 |
 | ss | 22 |
-| hysteria2 | 3 |
+| hysteria2 | 1 |
 
 ## Top 20 fastest nodes (TCP connect, ms)
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-175 | trojan | 90.98.22.223 | 443 | 1.4 |
-| 2 | 🏳️ 💥Config_jo-261 | vless | ipfaast2.kingmna.com | 443 | 1.5 |
-| 3 | 🏳️ 💥Config_jo-175#1 | trojan | 199.232.78.159 | 443 | 1.6 |
-| 4 | 🏳️ 💥Config_jo-172#1 | trojan | ipfast.kingmna.com | 443 | 1.6 |
-| 5 | 🏳️ 💥Config_jo-211#2 | vless | 199.232.78.160 | 443 | 1.7 |
-| 6 | 🇺🇸 US | VLESS | @buffalo_vpn #1 [fast] | vless | 199.232.0.177 | 443 | 1.7 |
-| 7 | 🏳️ 💥Config_jo-169 | vless | 167.82.66.30 | 443 | 1.8 |
-| 8 | 🏳️ 💥Config_jo-179 | trojan | 90.98.22.143 | 443 | 2.2 |
-| 9 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 2.4 |
-| 10 | 🏳️ 💥Config_jo-198 | vless | ipfaast1.kingmna.com | 443 | 3.0 |
-| 11 | 🏳️ 💥Config_jo-225 | vless | 199.232.78.120 | 443 | 3.0 |
-| 12 | 🏳️ 💥Config_jo-258 | vless | ipfaast1.kingmna.com | 443 | 3.2 |
-| 13 | 🇺🇸 US | VLESS | @minovpnch #1 [fast] | vless | 151.101.129.203 | 443 | 3.2 |
-| 14 | 🏳️ 💥Config_jo-199 | vless | ipfaast2.kingmna.com | 443 | 3.5 |
-| 15 | 🏳️ 💥Config_jo-173#1 | trojan | ipfast.kingmna.com | 443 | 3.6 |
-| 16 | 🇺🇸 US | VLESS | @prrofile_purple #1 [fast] | vless | 199.232.8.223 | 443 | 3.7 |
-| 17 | 🏳️ 💥Config_jo-209 | trojan | 90.98.22.173 | 443 | 3.8 |
-| 18 | 🇺🇸 💥Config_jo-99#3 | ss | 67.220.70.102 | 19999 | 4.6 |
-| 19 | 🏳️ 💥Config_jo-262#1 | vless | ipfaast3.kingmna.com | 443 | 4.6 |
-| 20 | 🇺🇸US-95.215.201.18-0157 | ss | 95.215.201.18 | 19999 | 5.4 |
+| 1 | 🇽🇽 XX | VLESS | @prrofile_purple #6 [fast] | vless | 188.114.97.6 | 443 | 6.0 |
+| 2 | 🇽🇽 XX | VMESS | @iranvpnet #1 [fast] | vmess | mute-math-d64e.0e503992ad7026.WOrKERs.deV | 443 | 6.0 |
+| 3 | 🏁RELAY-104.18.8.83-1013 | trojan | www.calmlunch.com | 443 | 6.1 |
+| 4 | 🏳️ 💥Config_jo-183 | vless | 172.67.159.162 | 443 | 6.1 |
+| 5 | 🏁RELAY-1.1.1.1-0793 | vmess | 1.1.1.1 | 443 | 6.1 |
+| 6 | 🏁RELAY-104.16.174.143-1133 | trojan | 104.16.174.143 | 443 | 6.1 |
+| 7 | 🇽🇽 XX | VLESS | @iran_access #3 [fast] | vless | 188.114.96.1 | 443 | 6.1 |
+| 8 | 🏁RELAY-203.30.191.193-0025 | vmess | 203.30.191.193 | 443 | 6.1 |
+| 9 | 🏁RELAY-104.21.79.246-8780 | trojan | 104.21.79.246 | 443 | 6.1 |
+| 10 | 🇸🇪 SE | VLESS | @free_vip3 #5 [fast] | vless | 185.146.173.58 | 8080 | 6.1 |
+| 11 | 🏁RELAY-188.114.99.10-0053 | vmess | 188.114.99.10 | 443 | 6.2 |
+| 12 | 🏳️ 💥Config_jo-257 | vless | 104.16.117.43 | 2083 | 6.2 |
+| 13 | 🇽🇽 XX | VMESS | @manstervpn #1 [fast] | vmess | 104.16.60.8 | 2086 | 6.2 |
+| 14 | 🏳️ 💥Config_jo-208 | vless | 104.17.139.193 | 2083 | 6.2 |
+| 15 | 🇽🇽 XX | VLESS | @manstervpn #4 [fast] | vless | 104.16.60.8 | 443 | 6.2 |
+| 16 | 🇸🇪 SE | VLESS | @realvpnmaster #5 [fast] | vless | 185.146.173.185 | 2095 | 6.2 |
+| 17 | 🏁RELAY-162.159.12.212-0937 | trojan | 162.159.12.212 | 443 | 6.3 |
+| 18 | 🏁RELAY-104.16.174.12-0978 | trojan | 104.16.174.12 | 443 | 6.3 |
+| 19 | 🏁RELAY-170.114.46.6-0756 | vmess | support.zoom.us | 8080 | 6.3 |
+| 20 | 🏁RELAY-104.18.9.83-0980 | trojan | 104.18.9.83 | 443 | 6.3 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
