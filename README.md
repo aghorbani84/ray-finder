@@ -125,8 +125,8 @@ Maintained by [aghorbani84](https://github.com/aghorbani84).
 <!-- STATS:START -->
 ## 📊 Pipeline stats (last automated run)
 
-- **Last run:** 2026-12-20 21:42 UTC
-- **Raw configs fetched:** 8456
-- **Reachable after testing:** 1984
+- **Last run:** 2026-12-21 05:48 UTC
+- **Raw configs fetched:** 8513
+- **Reachable after testing:** 1996
 - **Nodes shipped in this repo:** **150** (hysteria2: 2, ss: 22, trojan: 24, vless: 77, vmess: 25)
 <!-- STATS:END -->
