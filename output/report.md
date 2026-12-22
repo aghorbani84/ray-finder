@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-21 15:35:28 UTC
+**Run timestamp:** 2026-12-22 00:44:12 UTC
 
 ## Subscription publisher
 
@@ -12,19 +12,19 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 8638 |
-| Parsed successfully | 6791 |
-| After cleaning/dedupe | 4603 |
-| TCP-reachable | 2052 |
+| Raw configs fetched | 9200 |
+| Parsed successfully | 7377 |
+| After cleaning/dedupe | 5161 |
+| TCP-reachable | 2110 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 337 | 2 | 0 |
-| R3ZARAHIMI | 3579 | 2 | 0 |
-| mahdibland | 4722 | 4 | 0 |
+| PSG | 343 | 2 | 0 |
+| R3ZARAHIMI | 3590 | 2 | 0 |
+| mahdibland | 5267 | 4 | 0 |
 
 ## Protocols in final selection
 
@@ -40,25 +40,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🇽🇽 XX | VLESS | @f_nirevil #1 [fast] | vless | creativecommons.org | 2086 | 5.9 |
-| 2 | 🏁RELAY-104.18.152.155-0979 | trojan | 104.18.152.155 | 443 | 5.9 |
-| 3 | 🇽🇽 XX | VLESS | @ai_duet #1 [fast] | vless | 104.16.7.70 | 2095 | 5.9 |
-| 4 | 🏁RELAY-190.93.246.4-0406 | vmess | 190.93.246.4 | 443 | 6.0 |
-| 5 | 🏁RELAY-1.1.1.1-0775 | vmess | 1.1.1.1 | 443 | 6.0 |
-| 6 | 🏁RELAY-172.64.146.66-0594 | trojan | www.wto.org | 8443 | 6.0 |
-| 7 | 🇽🇽 XX | VLESS | @mester_v2ray #3 [fast] | vless | 172.66.47.130 | 443 | 6.0 |
-| 8 | 🏁RELAY-104.16.174.34-1125 | trojan | 104.16.174.34 | 443 | 6.0 |
-| 9 | 🇺🇸 US | VLESS | @novinology #1 [fast] | vless | 104.31.16.65 | 2095 | 6.0 |
-| 10 | 🇺🇸 US | VLESS | @jokerv2ray #3 [fast] | vless | 66.235.200.51 | 2053 | 6.0 |
-| 11 | 🇽🇽 XX | VLESS | @tanhanet #2 [fast] | vless | 173.245.59.191 | 8443 | 6.0 |
-| 12 | 🇽🇽 XX | VLESS | @kesslervpn #2 [fast] | vless | 104.18.12.149 | 443 | 6.0 |
-| 13 | 🏁RELAY-170.114.46.6-0738 | vmess | support.zoom.us | 8080 | 6.1 |
-| 14 | 🏁RELAY-190.93.246.2-0023 | vmess | 190.93.246.2 | 443 | 6.1 |
-| 15 | 🏁RELAY-172.64.229.114-0916 | trojan | 172.64.229.114 | 8443 | 6.1 |
-| 16 | 🏁RELAY-104.18.17.77-0741 | vmess | hgtrojan.zabc.net | 2083 | 6.1 |
-| 17 | 🇺🇸US-198.62.62.23-0992 | trojan | 198.62.62.23 | 443 | 6.1 |
-| 18 | 🏁RELAY-172.64.152.150-7629 | vmess | 172.64.152.150 | 443 | 6.1 |
-| 19 | 🏁RELAY-104.16.174.101-1002 | trojan | 104.16.174.101 | 443 | 6.1 |
-| 20 | 🏁RELAY-104.16.89.120-1078 | trojan | 104.16.89.120 | 443 | 6.1 |
+| 1 | 🏳️ 💥Config_jo-215 | vless | freesocks.work | 2083 | 5.8 |
+| 2 | 🇺🇸 US | VMESS | @mi_pn_official #2 [fast] | vmess | 172.67.71.160 | 443 | 5.8 |
+| 3 | 🏁RELAY-104.18.41.190-2092 | trojan | www.wto.org | 8443 | 5.8 |
+| 4 | 🏳️ 💥Config_jo-241 | vless | freesocks.work | 2083 | 5.8 |
+| 5 | 🏁RELAY-104.18.152.161-2485 | trojan | 104.18.152.161 | 443 | 5.8 |
+| 6 | 🏳️ 💥Config_jo-232 | vless | 141.193.213.21 | 2053 | 5.8 |
+| 7 | 🏁RELAY-104.21.91.112-6770 | trojan | jp2.sanfen001.pics | 443 | 5.8 |
+| 8 | 🇽🇽 XX | VLESS | @free4allvpn #2 [fast] | vless | 104.21.86.253 | 443 | 5.8 |
+| 9 | 🇽🇽 XX | VLESS | @dailyv2ray #2 [fast] | vless | mci.ircf.space | 2096 | 5.8 |
+| 10 | 🏁RELAY-104.21.85.20-9373 | ss | passconf.xyz | 8080 | 5.9 |
+| 11 | 🇺🇸247195 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 104.18.37.116 | 8443 | 5.9 |
+| 12 | 🏁RELAY-141.193.213.21-1955 | vmess | news.microsoft.com | 443 | 5.9 |
+| 13 | 🏳️ 💥Config_jo-158 | trojan | 104.19.64.105 | 443 | 5.9 |
+| 14 | 🏁RELAY-104.18.43.29-2409 | trojan | 104.18.43.29 | 8443 | 5.9 |
+| 15 | 🏳️ 💥Config_jo-210#1 | vless | 108.162.194.135 | 443 | 5.9 |
+| 16 | 🏁RELAY-162.159.91.211-2476 | trojan | 162.159.91.211 | 443 | 5.9 |
+| 17 | 🏳️ 💥Config_jo-230 | vless | 172.64.80.1 | 443 | 5.9 |
+| 18 | 🏁RELAY-162.159.153.4-2520 | trojan | 162.159.153.4 | 443 | 5.9 |
+| 19 | 🏳️ 💥Config_jo-221 | vless | GROK.COM | 2052 | 5.9 |
+| 20 | 🏁RELAY-104.18.152.229-2602 | trojan | 104.18.152.229 | 443 | 5.9 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
