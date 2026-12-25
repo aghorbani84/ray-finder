@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-25 13:57:33 UTC
+**Run timestamp:** 2026-12-25 23:01:19 UTC
 
 ## Subscription publisher
 
@@ -12,19 +12,19 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 5312 |
-| Parsed successfully | 5175 |
-| After cleaning/dedupe | 4060 |
-| TCP-reachable | 1901 |
+| Raw configs fetched | 7914 |
+| Parsed successfully | 6100 |
+| After cleaning/dedupe | 4895 |
+| TCP-reachable | 2262 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 331 | 2 | 0 |
-| R3ZARAHIMI | 2697 | 2 | 0 |
-| mahdibland | 2284 | 2 | 2 |
+| PSG | 336 | 2 | 0 |
+| R3ZARAHIMI | 2786 | 2 | 0 |
+| mahdibland | 4792 | 4 | 0 |
 
 ## Protocols in final selection
 
@@ -40,25 +40,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🇺🇸 US | VLESS | @buffalo_vpn #1 [fast] | vless | 199.232.0.177 | 443 | 1.5 |
-| 2 | 🏳️ 💥Config_jo-177#1 | trojan | 167.82.64.46 | 443 | 1.5 |
-| 3 | 🏳️ 💥Config_jo-173#1 | trojan | 90.98.0.5 | 443 | 1.6 |
-| 4 | 🇺🇸 US | VLESS | @minovpnch #1 [fast] | vless | 151.101.129.203 | 443 | 1.7 |
-| 5 | 🏳️ 💥Config_jo-173 | trojan | ipfast.kingmna.com | 443 | 1.7 |
-| 6 | 🏳️ 💥Config_jo-178 | trojan | ipfaast4.kingmna.com | 443 | 1.8 |
-| 7 | 🏳️ 💥Config_jo-180 | trojan | ipfaast2.kingmna.com | 443 | 2.1 |
-| 8 | 🏳️ 💥Config_jo-176#1 | trojan | ipfaast1.kingmna.com | 443 | 2.1 |
-| 9 | 🏳️ 💥Config_jo-210#1 | vless | 146.75.57.238 | 443 | 2.4 |
-| 10 | 🏳️ 💥Config_jo-238 | vless | ipfaast1.kingmna.com | 443 | 2.8 |
-| 11 | 🇺🇸 💥Config_jo-82#2 | ss | 95.215.201.18 | 19999 | 2.9 |
-| 12 | 🏳️ 💥Config_jo-183 | vless | aisplay.ais.co.th | 80 | 2.9 |
-| 13 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 3.0 |
-| 14 | 🏳️ 💥Config_jo-169#1 | trojan | ipfaast1.kingmna.com | 443 | 3.3 |
-| 15 | 🏳️ 💥Config_jo-211#1 | vless | 199.232.20.113 | 443 | 3.4 |
-| 16 | 🏳️ 💥Config_jo-175 | trojan | ipfaast2.kingmna.com | 443 | 3.4 |
-| 17 | 🇺🇸 💥Config_jo-200#1 | vless | 45.86.48.7 | 52014 | 3.5 |
-| 18 | 🏳️ 💥Config_jo-176#2 | vless | ipfast.kingmna.com | 443 | 3.5 |
-| 19 | 🏳️ 💥Config_jo-182 | vless | aisplay.ais.co.th | 80 | 4.0 |
-| 20 | 🏳️ 💥Config_jo-168 | trojan | ipfaast3.kingmna.com | 443 | 4.1 |
+| 1 | 🏳️ 💥Config_jo-169#1 | trojan | ipfaast1.kingmna.com | 443 | 1.2 |
+| 2 | 🇽🇽 XX | VLESS | @freev2flyng #2 [fast] | vless | www.speedtest.net | 8080 | 1.3 |
+| 3 | 🇽🇽 XX | VLESS | @nepo_v2ray #2 [fast] | vless | 172.67.183.230 | 443 | 1.3 |
+| 4 | 🏁RELAY-172.67.215.250-5276 | trojan | kr1.sanfen001.pics | 443 | 1.3 |
+| 5 | 🇺🇸 US | VLESS | @manstervpn #1 [fast] | vless | 151.101.3.8 | 80 | 1.3 |
+| 6 | 🏁RELAY-104.18.152.210-1010 | trojan | 104.18.152.210 | 443 | 1.4 |
+| 7 | 🏳️ 💥Config_jo-201 | vless | chatgpt.com | 2053 | 1.4 |
+| 8 | 🏁RELAY-104.21.91.112-5277 | trojan | kr2.sanfen001.pics | 443 | 1.4 |
+| 9 | 🏳️ 💥Config_jo-241 | vless | 185.18.250.2 | 443 | 1.4 |
+| 10 | 🏳️ 💥Config_jo-193#1 | vless | 188.114.99.137 | 2083 | 1.4 |
+| 11 | 🇽🇽 XX | VLESS | @mester_v2ray #3 [fast] | vless | 172.66.47.130 | 443 | 1.4 |
+| 12 | 🇺🇸 US | VLESS | @jokerv2ray #3 [fast] | vless | 66.235.200.51 | 2053 | 1.4 |
+| 13 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 1.4 |
+| 14 | 🇺🇸 US | VLESS | @minovpnch #1 [fast] | vless | 151.101.129.203 | 443 | 1.4 |
+| 15 | 🇽🇽 XX | VLESS | @freev2flyng #1 [fast] | vless | 188.114.97.3 | 443 | 1.4 |
+| 16 | 🇸🇪 SE | VLESS | @realvpnmaster #1 [fast] | vless | 185.146.173.185 | 2095 | 1.4 |
+| 17 | 🇺🇸 US | VLESS | @deli_servers #1 [fast] | vless | www.gcore.com | 80 | 1.4 |
+| 18 | @meliproxyy#31 | vmess | 185.230.230.8 | 1270 | 1.5 |
+| 19 | 🇺🇸 💥Config_jo-81 | ss | 67.220.95.249 | 19999 | 1.5 |
+| 20 | 🏁RELAY-104.26.3.161-1346 | vmess | America.com | 443 | 1.5 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
