@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-27 13:28:32 UTC
+**Run timestamp:** 2026-12-27 22:22:37 UTC
 
 ## Subscription publisher
 
@@ -12,19 +12,19 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 7394 |
-| Parsed successfully | 5853 |
-| After cleaning/dedupe | 4740 |
-| TCP-reachable | 2176 |
+| Raw configs fetched | 4739 |
+| Parsed successfully | 4142 |
+| After cleaning/dedupe | 3197 |
+| TCP-reachable | 1965 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 332 | 2 | 0 |
-| R3ZARAHIMI | 2775 | 2 | 0 |
-| mahdibland | 4287 | 4 | 0 |
+| PSG | 327 | 2 | 0 |
+| R3ZARAHIMI | 2797 | 2 | 0 |
+| mahdibland | 1615 | 4 | 0 |
 
 ## Protocols in final selection
 
@@ -39,25 +39,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-168 | trojan | ipfaast3.kingmna.com | 443 | 5.2 |
-| 2 | 🇺🇸 US | VLESS | @netmellianti #1 [fast] | vless | 23.235.33.98 | 80 | 5.3 |
-| 3 | 🇺🇸 US | VLESS | @mastervpnshop1 #1 [fast] | vless | 104.31.16.65 | 2096 | 5.3 |
-| 4 | 🏁RELAY-141.101.115.100-0029 | vmess | 141.101.115.100 | 443 | 5.4 |
-| 5 | 🏳️ 💥Config_jo-177#1 | trojan | 167.82.64.46 | 443 | 5.4 |
-| 6 | 🇽🇽 XX | VLESS | @kesslervpn #2 [fast] | vless | 104.18.12.149 | 443 | 5.4 |
-| 7 | 🇺🇸 💥Config_jo-74#1 | trojan | ZELVOX.up.railway.app | 443 | 5.4 |
-| 8 | 🇽🇽 XX | VLESS | @artemis_vpn_free #6 [fast] | vless | de.huge-b.com | 2053 | 5.4 |
-| 9 | 🏳️ 💥Config_jo-62 | trojan | ipfaast1.kingmna.com | 443 | 5.4 |
-| 10 | 🇽🇽 XX | VLESS | @nepo_v2ray #4 [fast] | vless | 104.24.177.7 | 2083 | 5.4 |
-| 11 | 🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast] | vless | 104.21.12.150 | 8443 | 5.4 |
-| 12 | 🏁RELAY-203.24.108.9-0406 | vmess | 203.24.108.9 | 443 | 5.5 |
-| 13 | 🏁RELAY-190.93.246.195-0021 | vmess | 190.93.246.195 | 443 | 5.5 |
-| 14 | 🏁RELAY-190.93.245.3-0020 | vmess | 190.93.245.3 | 443 | 5.5 |
-| 15 | 🏁RELAY-190.93.245.170-0019 | vmess | 190.93.245.170 | 443 | 5.5 |
-| 16 | 🏳️ 💥Config_jo-177 | trojan | 104.18.32.47 | 443 | 5.5 |
-| 17 | 🇺🇸 💥Config_jo-196 | vless | myweb-production-fecfe9e1.up.railway.app | 443 | 5.5 |
-| 18 | 🇺🇸 US | VLESS | @minovpnch #2 [fast] | vless | 151.101.66.219 | 443 | 5.5 |
-| 19 | 🇺🇸 US | VLESS | @garnet_free #2 [fast] | vless | discord.gg | 8080 | 5.5 |
-| 20 | 🇽🇽 XX | VLESS | @proxy_confiingir #1 [fast] | vless | toy-people.com | 8880 | 5.5 |
+| 1 | 🇽🇽 XX | VLESS | @prrofile_purple #6 [fast] | vless | 188.114.97.6 | 443 | 4.7 |
+| 2 | 🏳️ 💥Config_jo-177#1 | trojan | 167.82.64.46 | 443 | 4.7 |
+| 3 | 🇽🇽 XX | VLESS | @lockey_vpn #5 [fast] | vless | www.speedtest.net | 8880 | 4.7 |
+| 4 | 🏳️ 💥Config_jo-176 | trojan | 104.26.5.57 | 443 | 4.8 |
+| 5 | 🏳️ 💥Config_jo-252#1 | vless | 8.6.112.0 | 443 | 4.8 |
+| 6 | 🏳️ 💥Config_jo-173 | trojan | 90.98.0.5 | 443 | 4.8 |
+| 7 | 🇺🇸 US | VLESS | @minovpnch #1 [fast] | vless | 151.101.129.203 | 443 | 4.8 |
+| 8 | 🇨🇦 CA | VLESS | @serverv2ray00 #1 [fast] | vless | 23.227.60.7 | 443 | 4.8 |
+| 9 | @bored_vpn#2 | vmess | US032024.ssgreen.org | 443 | 4.9 |
+| 10 | 🇺🇸US-216.106.186.33-3826 | trojan | resources.findlocaljobnetworkandbuildcommunityconnections.com | 443 | 4.9 |
+| 11 | 🏳️ 💥Config_jo-133 | vless | 172.67.156.147 | 443 | 4.9 |
+| 12 | 🏳️ 💥Config_jo-189 | vless | 104.27.56.173 | 443 | 4.9 |
+| 13 | 🏳️ 💥Config_jo-199 | vless | 172.64.147.22 | 443 | 4.9 |
+| 14 | 🇽🇽 XX | VLESS | @miov2ray #2 [fast] | vless | 172.67.183.26 | 443 | 4.9 |
+| 15 | 🇺🇸 US | VLESS | @msv2raynp #1 [fast] | vless | 151.101.64.155 | 80 | 4.9 |
+| 16 | 🇽🇽 XX | VLESS | @customizev2ray #5 [fast] | vless | 188.114.98.224 | 2095 | 4.9 |
+| 17 | 🇽🇽 XX | VMESS | @iranvpnet #1 [fast] | vmess | mute-math-d64e.0e503992ad7026.WOrKERs.deV | 443 | 5.0 |
+| 18 | 🏳️ 💥Config_jo-177 | trojan | 104.18.32.47 | 443 | 5.0 |
+| 19 | 🏳️ 💥Config_jo-101 | vless | 104.17.187.57 | 443 | 5.0 |
+| 20 | 🏳️ 💥Config_jo-141 | vless | 188.114.99.0 | 443 | 5.0 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
