@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-27 05:54:01 UTC
+**Run timestamp:** 2026-12-27 13:28:32 UTC
 
 ## Subscription publisher
 
@@ -12,18 +12,18 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 7351 |
-| Parsed successfully | 5810 |
-| After cleaning/dedupe | 4697 |
-| TCP-reachable | 2150 |
+| Raw configs fetched | 7394 |
+| Parsed successfully | 5853 |
+| After cleaning/dedupe | 4740 |
+| TCP-reachable | 2176 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 330 | 2 | 0 |
-| R3ZARAHIMI | 2734 | 2 | 0 |
+| PSG | 332 | 2 | 0 |
+| R3ZARAHIMI | 2775 | 2 | 0 |
 | mahdibland | 4287 | 4 | 0 |
 
 ## Protocols in final selection
@@ -39,25 +39,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-169 | trojan | ipfaast1.kingmna.com | 443 | 7.7 |
-| 2 | 🇺🇸247919 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 173.232.182.98 | 1270 | 8.1 |
-| 3 | 🏁RELAY-203.30.189.191-0390 | vmess | 203.30.189.191 | 443 | 8.1 |
-| 4 | 🏳️ 💥Config_jo-176#1 | vless | ipfast.kingmna.com | 443 | 8.2 |
-| 5 | 🏳️ 💥Config_jo-176 | trojan | 104.26.5.57 | 443 | 8.2 |
-| 6 | 🏳️ 💥Config_jo-133 | vless | 172.67.156.147 | 443 | 8.3 |
-| 7 | 🏳️ 💥Config_jo-136 | vless | 66.81.247.6 | 2087 | 8.3 |
-| 8 | 🏳️ 💥Config_jo-101#1 | vless | 104.17.157.168 | 443 | 8.3 |
-| 9 | 🇺🇸 US | VLESS | @netmellianti #1 [fast] | vless | 23.235.33.98 | 80 | 8.4 |
-| 10 | 🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast] | vless | www.speedtest.net | 80 | 8.4 |
-| 11 | 🏳️ 💥Config_jo-171 | trojan | 188.114.98.0 | 443 | 8.5 |
-| 12 | 🇺🇸 💥Config_jo-63 | ss | 167.88.62.7 | 19999 | 8.6 |
-| 13 | ConfigV2RayNG#8 | vmess | 188.114.99.137 | 80 | 8.6 |
-| 14 | 🇽🇽 XX | VLESS | @new_proxy_channel #4 [fast] | vless | 188.114.99.99 | 2053 | 8.6 |
-| 15 | 🇺🇸248774 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 173.232.182.96 | 11371 | 8.7 |
-| 16 | 🏳️ 💥Config_jo-253 | vless | zaked-95e4.wopecuyubak61.workers.dev | 443 | 8.7 |
-| 17 | 🇽🇽 XX | VLESS | @artemis_vpn_free #5 [fast] | vless | de.huge-b.com | 8880 | 8.7 |
-| 18 | 🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast] | vless | securitytrails.com | 443 | 8.7 |
-| 19 | Channel : @Daily_Configs#1 | vmess | 188.114.96.1 | 443 | 8.8 |
-| 20 | 🏁RELAY-172.67.178.55-4450 | vmess | 172.67.178.55 | 443 | 8.8 |
+| 1 | 🏳️ 💥Config_jo-168 | trojan | ipfaast3.kingmna.com | 443 | 5.2 |
+| 2 | 🇺🇸 US | VLESS | @netmellianti #1 [fast] | vless | 23.235.33.98 | 80 | 5.3 |
+| 3 | 🇺🇸 US | VLESS | @mastervpnshop1 #1 [fast] | vless | 104.31.16.65 | 2096 | 5.3 |
+| 4 | 🏁RELAY-141.101.115.100-0029 | vmess | 141.101.115.100 | 443 | 5.4 |
+| 5 | 🏳️ 💥Config_jo-177#1 | trojan | 167.82.64.46 | 443 | 5.4 |
+| 6 | 🇽🇽 XX | VLESS | @kesslervpn #2 [fast] | vless | 104.18.12.149 | 443 | 5.4 |
+| 7 | 🇺🇸 💥Config_jo-74#1 | trojan | ZELVOX.up.railway.app | 443 | 5.4 |
+| 8 | 🇽🇽 XX | VLESS | @artemis_vpn_free #6 [fast] | vless | de.huge-b.com | 2053 | 5.4 |
+| 9 | 🏳️ 💥Config_jo-62 | trojan | ipfaast1.kingmna.com | 443 | 5.4 |
+| 10 | 🇽🇽 XX | VLESS | @nepo_v2ray #4 [fast] | vless | 104.24.177.7 | 2083 | 5.4 |
+| 11 | 🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast] | vless | 104.21.12.150 | 8443 | 5.4 |
+| 12 | 🏁RELAY-203.24.108.9-0406 | vmess | 203.24.108.9 | 443 | 5.5 |
+| 13 | 🏁RELAY-190.93.246.195-0021 | vmess | 190.93.246.195 | 443 | 5.5 |
+| 14 | 🏁RELAY-190.93.245.3-0020 | vmess | 190.93.245.3 | 443 | 5.5 |
+| 15 | 🏁RELAY-190.93.245.170-0019 | vmess | 190.93.245.170 | 443 | 5.5 |
+| 16 | 🏳️ 💥Config_jo-177 | trojan | 104.18.32.47 | 443 | 5.5 |
+| 17 | 🇺🇸 💥Config_jo-196 | vless | myweb-production-fecfe9e1.up.railway.app | 443 | 5.5 |
+| 18 | 🇺🇸 US | VLESS | @minovpnch #2 [fast] | vless | 151.101.66.219 | 443 | 5.5 |
+| 19 | 🇺🇸 US | VLESS | @garnet_free #2 [fast] | vless | discord.gg | 8080 | 5.5 |
+| 20 | 🇽🇽 XX | VLESS | @proxy_confiingir #1 [fast] | vless | toy-people.com | 8880 | 5.5 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
