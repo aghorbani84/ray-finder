@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-28 22:34:46 UTC
+**Run timestamp:** 2026-12-29 07:16:57 UTC
 
 ## Subscription publisher
 
@@ -12,19 +12,19 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 5146 |
-| Parsed successfully | 4362 |
-| After cleaning/dedupe | 3289 |
-| TCP-reachable | 2168 |
+| Raw configs fetched | 7504 |
+| Parsed successfully | 5984 |
+| After cleaning/dedupe | 4894 |
+| TCP-reachable | 2239 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 333 | 2 | 0 |
-| R3ZARAHIMI | 2963 | 2 | 0 |
-| mahdibland | 1850 | 4 | 0 |
+| PSG | 331 | 2 | 0 |
+| R3ZARAHIMI | 2962 | 2 | 0 |
+| mahdibland | 4211 | 4 | 0 |
 
 ## Protocols in final selection
 
@@ -39,25 +39,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-106#1 | vless | ipv44.zedmodeonfu.cyou | 443 | 0.9 |
-| 2 | 🏳️ 💥Config_jo-194#1 | vless | 151.101.129.242 | 443 | 0.9 |
-| 3 | 🏳️ 💥Config_jo-178#2 | vless | imaginary-warren.video-streams.org | 443 | 0.9 |
-| 4 | 🏳️ 💥Config_jo-192 | vless | piracy-android.video-streams.org | 443 | 0.9 |
-| 5 | 🇺🇸 US | VLESS | @minovpnch #1 [fast] | vless | 151.101.129.203 | 443 | 0.9 |
-| 6 | 🇺🇸 US | VLESS | @buffalo_vpn #1 [fast] | vless | 199.232.0.177 | 443 | 0.9 |
-| 7 | 🏳️ 💥Config_jo-168 | trojan | ipfaast3.kingmna.com | 443 | 1.0 |
-| 8 | 🏳️ 💥Config_jo-105 | vless | ipv4.zedmodeonfu.cyou | 443 | 1.0 |
-| 9 | 🇺🇸 US | VLESS | @minovpnch #2 [fast] | vless | 151.101.66.219 | 443 | 1.0 |
-| 10 | 🏳️ 💥Config_jo-133#1 | vless | 199.232.237.79 | 443 | 1.1 |
-| 11 | 🏳️ 💥Config_jo-171 | vless | 146.75.59.186 | 443 | 1.1 |
-| 12 | 🏳️ 💥Config_jo-195 | vless | 151.101.65.242 | 443 | 1.1 |
-| 13 | 🏳️ 💥Config_jo-182#1 | vless | anecdotal-part.video-streams.org | 443 | 1.1 |
-| 14 | 🏳️ 💥Config_jo-185 | vless | adheres-scruple.quick-cdn.net | 443 | 1.1 |
-| 15 | 🇺🇸 US | VLESS | @free4allvpn #1 [fast] | vless | 151.101.25.242 | 80 | 1.1 |
-| 16 | 🏳️ 💥Config_jo-169 | trojan | ipfaast1.kingmna.com | 443 | 1.2 |
-| 17 | 🏳️ 💥Config_jo-185#1 | vless | barbered-mattocks.video-streams.org | 443 | 1.2 |
-| 18 | 🇺🇸 US | VLESS | @deli_servers #1 [fast] | vless | www.gcore.com | 80 | 1.2 |
-| 19 | 🇺🇸 US | VLESS | @manstervpn #1 [fast] | vless | 151.101.3.8 | 80 | 1.2 |
-| 20 | 🏳️ 💥Config_jo-173 | trojan | 90.98.0.5 | 443 | 1.3 |
+| 1 | 🇺🇸 💥Config_jo-46#2 | ss | 38.114.121.171 | 19999 | 1.4 |
+| 2 | 🇺🇸 💥Config_jo-75 | ss | 38.114.121.185 | 19999 | 1.4 |
+| 3 | 🏳️ 💥Config_jo-96 | vless | ipv4.zedmodeonfu.cyou | 443 | 1.5 |
+| 4 | 🏳️ 💥Config_jo-177#1 | trojan | 167.82.64.46 | 443 | 1.5 |
+| 5 | 🇺🇸 US | VLESS | @manstervpn #1 [fast] | vless | 151.101.3.8 | 80 | 1.5 |
+| 6 | 🇺🇸 💥Config_jo-117#2 | vless | 216.152.155.89 | 52014 | 1.6 |
+| 7 | 🇺🇸252214 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 38.128.66.93 | 1270 | 1.6 |
+| 8 | 🏳️ 💥Config_jo-238 | vless | ipfaast1.kingmna.com | 443 | 1.6 |
+| 9 | 🇺🇸 💥Config_jo-54#3 | ss | 38.128.66.47 | 19999 | 1.6 |
+| 10 | 🏳️ 💥Config_jo-186#1 | vless | sparkling-gadabout.quick-cdn.net | 443 | 1.6 |
+| 11 | 🇺🇸 💥Config_jo-48#3 | ss | 38.83.113.43 | 19999 | 1.6 |
+| 12 | 🇺🇸252543 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 38.114.121.145 | 1270 | 1.7 |
+| 13 | 🏳️ 💥Config_jo-124 | vless | quasarzone.com | 443 | 1.7 |
+| 14 | 🏳️ 💥Config_jo-157 | vless | 199.232.8.223 | 443 | 1.7 |
+| 15 | 🇸🇪 SE | VLESS | @free_vip3 #5 [fast] | vless | 185.146.173.58 | 8080 | 1.7 |
+| 16 | @meliproxyy#13 | vmess | 38.64.138.148 | 1270 | 1.8 |
+| 17 | 🇯🇵日本-vmess-38 | vmess | JP032001.ssgreen.org | 443 | 1.8 |
+| 18 | 🏳️ 💥Config_jo-86 | vless | 146.75.57.111 | 443 | 1.8 |
+| 19 | 🏳️ 💥Config_jo-119#1 | vless | 162.159.153.209 | 443 | 1.8 |
+| 20 | 🇺🇸 💥Config_jo-142#1 | vless | render.com | 443 | 1.8 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
