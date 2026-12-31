@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-31 19:56:56 UTC
+**Run timestamp:** 2026-12-31 20:52:55 UTC
 
 ## Subscription publisher
 
@@ -12,10 +12,10 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 7929 |
-| Parsed successfully | 6169 |
-| After cleaning/dedupe | 5030 |
-| TCP-reachable | 2292 |
+| Raw configs fetched | 7977 |
+| Parsed successfully | 6204 |
+| After cleaning/dedupe | 5053 |
+| TCP-reachable | 2305 |
 | Selected for output | 150 |
 
 ## Per-source results
@@ -23,8 +23,8 @@
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
 | PSG | 339 | 2 | 0 |
-| R3ZARAHIMI | 3168 | 2 | 0 |
-| mahdibland | 4422 | 4 | 0 |
+| R3ZARAHIMI | 3228 | 2 | 0 |
+| mahdibland | 4410 | 4 | 0 |
 
 ## Protocols in final selection
 
@@ -40,25 +40,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🇺🇸 💥Config_jo-90#1 | vless | 54.148.89.32 | 443 | 1.3 |
-| 2 | 🇺🇸 💥Config_jo-76#2 | vless | 44.227.253.200 | 443 | 1.4 |
-| 3 | 🏁RELAY-104.21.91.112-5048 | trojan | jp2.sanfen001.pics | 443 | 5.9 |
-| 4 | 🏁RELAY-172.64.152.150-7643 | vmess | 172.64.152.150 | 443 | 6.0 |
-| 5 | 🏳️ 💥Config_jo-143 | vless | 162.159.147.77 | 443 | 6.0 |
-| 6 | 🏳️ 💥Config_jo-176 | vless | 188.114.99.137 | 8443 | 6.0 |
-| 7 | 🇽🇽 XX | VLESS | @father_vpn #1 [fast] | vless | 188.114.97.6 | 443 | 6.0 |
-| 8 | 🇽🇽 XX | VLESS | @free4allvpn #2 [fast] | vless | 104.21.86.253 | 443 | 6.0 |
-| 9 | 🇽🇽 XX | VLESS | @iran_access #3 [fast] | vless | 188.114.96.1 | 443 | 6.0 |
-| 10 | 🇽🇽 XX | VLESS | @pro_chaneel #1 [fast] | vless | 104.18.12.126 | 2053 | 6.0 |
-| 11 | 🇸🇪 SE | VLESS | @realvpnmaster #3 [fast] | vless | 185.146.173.185 | 2095 | 6.0 |
-| 12 | ConfigV2RayNG#9 | vmess | 172.64.80.1 | 8443 | 6.1 |
-| 13 | 🏳️ 💥Config_jo-53 | trojan | http.dev | 443 | 6.1 |
-| 14 | ConfigV2RayNG#10 | vmess | 172.67.161.144 | 8443 | 6.1 |
-| 15 | 🏁RELAY-104.18.6.82-0460 | vmess | 104.18.6.82 | 443 | 6.1 |
-| 16 | 🏁RELAY-172.64.154.222-7635 | vmess | 172.64.154.222 | 443 | 6.1 |
-| 17 | 🇽🇽 XX | VMESS | @nofiltering2 #1 [fast] | vmess | 172.67.156.121 | 443 | 6.1 |
-| 18 | 🏳️ 💥Config_jo-106#2 | vless | 172.64.150.17 | 443 | 6.1 |
-| 19 | 🏳️ 💥Config_jo-96#1 | vless | 172.67.74.177 | 443 | 6.1 |
-| 20 | 🏳️ 💥Config_jo-110#2 | vless | 188.114.97.1 | 443 | 6.1 |
+| 1 | 🇺🇸 💥Config_jo-90#1 | vless | 54.148.89.32 | 443 | 1.4 |
+| 2 | 🇺🇸 💥Config_jo-76#2 | vless | 44.227.253.200 | 443 | 1.7 |
+| 3 | @meliproxyy#8 | vmess | 188.114.97.6 | 443 | 5.7 |
+| 4 | 🇽🇽 XX | VLESS | @lockey_vpn #3 [fast] | vless | www.speedtest.net | 8880 | 6.0 |
+| 5 | 🏁RELAY-104.21.91.112-5015 | trojan | kr1.sanfen001.pics | 443 | 6.1 |
+| 6 | ConfigV2RayNG#9 | vmess | 172.64.80.1 | 8443 | 6.1 |
+| 7 | 🏁RELAY-104.16.183.101-8788 | trojan | 104.16.183.101 | 443 | 6.1 |
+| 8 | 🇺🇸 US | VMESS | @ir_netproxy #1 [fast] | vmess | 172.67.207.114 | 443 | 6.1 |
+| 9 | 🏳️ 💥Config_jo-104#1 | vless | 104.17.187.57 | 443 | 6.1 |
+| 10 | 🇨🇦254911 | ⚡️Telegram = t.me/SOSkeyNET | vmess | www.windowsmsidownloads.com | 443 | 6.2 |
+| 11 | 🏳️ 💥Config_jo-125 | vless | 172.67.217.240 | 443 | 6.2 |
+| 12 | 🇺🇸 US | VMESS | @mi_pn_official #2 [fast] | vmess | 172.67.71.160 | 443 | 6.2 |
+| 13 | 🏳️ 💥Config_jo-200 | vless | 188.114.99.0 | 2087 | 6.2 |
+| 14 | 🏳️ 💥Config_jo-113#2 | vless | 104.17.136.107 | 443 | 6.2 |
+| 15 | 🏳️ 💥Config_jo-120 | vless | 188.164.248.18 | 443 | 6.2 |
+| 16 | 🏳️ 💥Config_jo-107#3 | vless | 31.43.179.0 | 443 | 6.2 |
+| 17 | 🏳️ 💥Config_jo-121 | vless | saas.sin.fan | 443 | 6.2 |
+| 18 | 🏳️ 💥Config_jo-168#1 | vless | 104.25.140.242 | 443 | 6.2 |
+| 19 | 🇽🇽 XX | VLESS | @iran_access #3 [fast] | vless | 188.114.96.1 | 443 | 6.2 |
+| 20 | 🇽🇽 XX | VLESS | @pro_chaneel #1 [fast] | vless | 104.18.12.126 | 2053 | 6.2 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
