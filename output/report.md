@@ -1,6 +1,6 @@
 # iran-v2ray-finder run report
 
-**Run timestamp:** 2026-12-31 20:56:49 UTC
+**Run timestamp:** 2027-01-01 07:03:51 UTC
 
 ## Subscription publisher
 
@@ -12,19 +12,19 @@
 
 | Stage | Count |
 |---|---|
-| Raw configs fetched | 7977 |
-| Parsed successfully | 6204 |
-| After cleaning/dedupe | 5053 |
-| TCP-reachable | 2329 |
+| Raw configs fetched | 7964 |
+| Parsed successfully | 6176 |
+| After cleaning/dedupe | 5046 |
+| TCP-reachable | 2314 |
 | Selected for output | 150 |
 
 ## Per-source results
 
 | Source | Configs | URLs ok | URLs failed |
 |---|---|---|---|
-| PSG | 339 | 2 | 0 |
-| R3ZARAHIMI | 3228 | 2 | 0 |
-| mahdibland | 4410 | 4 | 0 |
+| PSG | 346 | 2 | 0 |
+| R3ZARAHIMI | 3188 | 2 | 0 |
+| mahdibland | 4430 | 4 | 0 |
 
 ## Protocols in final selection
 
@@ -40,25 +40,25 @@
 
 | # | Name | Protocol | Server | Port | Latency (ms) |
 |---|---|---|---|---|---|
-| 1 | 🏳️ 💥Config_jo-179#1 | vless | guessable-turnpikes.cdn-content.com | 443 | 1.5 |
-| 2 | 🏳️ 💥Config_jo-178#3 | vless | psf-2.weedly.top | 443 | 1.5 |
-| 3 | 🇺🇸 💥Config_jo-119 | vless | 38.114.121.53 | 52014 | 1.6 |
-| 4 | 🇺🇸252998 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 216.152.155.204 | 1270 | 1.6 |
-| 5 | 🇺🇸 💥Config_jo-31#1 | ss | 38.64.138.2 | 19999 | 1.6 |
-| 6 | 🇺🇸253343 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 216.106.178.224 | 1270 | 1.6 |
-| 7 | 🏳️ 💥Config_jo-171 | vless | 146.75.59.186 | 443 | 1.6 |
-| 8 | 🏳️ 💥Config_jo-182 | vless | anecdotal-part.video-streams.org | 443 | 1.6 |
-| 9 | 🇺🇸 💥Config_jo-35#1 | ss | 162.251.60.125 | 19999 | 1.7 |
-| 10 | 🇺🇸252543 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 38.114.121.145 | 1270 | 1.7 |
-| 11 | 🇺🇸252214 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 38.128.66.93 | 1270 | 1.7 |
-| 12 | 🏳️ 💥Config_jo-86 | vless | 146.75.57.111 | 443 | 1.7 |
-| 13 | @NetBroken#1 | vmess | 216.152.155.197 | 1270 | 1.7 |
-| 14 | 🏳️ 💥Config_jo-129#1 | vless | lay-prairie-corporation-lines.trycloudflare.com | 443 | 1.7 |
-| 15 | @v2raytun_kanfing#2 | vmess | 38.128.66.212 | 1270 | 1.7 |
-| 16 | 🏳️ 💥Config_jo-157 | vless | 199.232.8.223 | 443 | 1.7 |
-| 17 | 🏁RELAY-104.21.43.81-0905 | vmess | cg1c14.waimaojd.com | 443 | 1.7 |
-| 18 | 🏳️ 💥Config_jo-133#1 | vless | 199.232.237.79 | 443 | 1.7 |
-| 19 | 🏳️ 💥Config_jo-180 | vless | joyfuller-altruists.quick-cdn.net | 443 | 1.7 |
-| 20 | 🏳️ 💥Config_jo-178#2 | vless | imaginary-warren.video-streams.org | 443 | 1.7 |
+| 1 | 🇺🇸 💥Config_jo-90#1 | vless | 54.148.89.32 | 443 | 1.3 |
+| 2 | 🇺🇸 💥Config_jo-76#2 | vless | 44.227.253.200 | 443 | 1.4 |
+| 3 | 🏁RELAY-1.1.1.3-0889 | vmess | 1.1.1.3 | 443 | 5.3 |
+| 4 | 🏳️ 💥Config_jo-143 | vless | 162.159.147.77 | 443 | 5.3 |
+| 5 | 🇽🇽 XX | VLESS | @kesslervpn #2 [fast] | vless | 104.18.12.149 | 443 | 5.3 |
+| 6 | 🏁RELAY-104.21.12.87-8747 | trojan | 104.21.12.87 | 443 | 5.4 |
+| 7 | 🏳️ 💥Config_jo-109 | vless | 4azw0leguu5s.kmzbmoe2u3as.workers.dev | 443 | 5.4 |
+| 8 | 🏳️ 💥Config_jo-103#2 | vless | 172.64.156.164 | 443 | 5.4 |
+| 9 | 🏳️ 💥Config_jo-190 | vless | 104.17.142.122 | 443 | 5.4 |
+| 10 | 🏳️ 💥Config_jo-189 | vless | 8.6.112.0 | 443 | 5.4 |
+| 11 | 🇽🇽 XX | VLESS | @new_proxy_channel #2 [fast] | vless | 188.114.99.99 | 2096 | 5.4 |
+| 12 | 🇽🇽 XX | VMESS | @iranvpnet #1 [fast] | vmess | mute-math-d64e.0e503992ad7026.WOrKERs.deV | 443 | 5.5 |
+| 13 | 🏳️ 💥Config_jo-211 | vless | 188.164.248.143 | 443 | 5.5 |
+| 14 | 🏳️ 💥Config_jo-115 | vless | www.digitalocean.com | 443 | 5.5 |
+| 15 | 🇽🇽 XX | VLESS | @kesslervpn #3 [fast] | vless | 104.17.72.206 | 443 | 5.5 |
+| 16 | 🇽🇽 XX | VLESS | @manstervpn #4 [fast] | vless | 104.16.60.8 | 443 | 5.5 |
+| 17 | 🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast] | vless | 104.21.12.150 | 8443 | 5.5 |
+| 18 | 🏳️ 💥Config_jo-74 | trojan | 7wzssfesukds.rshydyr.workers.dev | 443 | 5.6 |
+| 19 | 🇺🇸253604 | ⚡️Telegram = t.me/SOSkeyNET | vmess | 188.114.99.137 | 443 | 5.6 |
+| 20 | 🏁RELAY-172.67.215.250-5014 | trojan | jp2.sanfen001.pics | 443 | 5.6 |
 
 _Latency is coarse TCP-handshake time measured from GitHub runners; actual usable ranking happens client-side via the `AUTO`/`TOP20` url-test groups._
